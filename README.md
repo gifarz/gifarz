@@ -24,7 +24,7 @@ My recent work spans **DeFi trading terminals and simulators, on-chain research,
 
 ## Featured work
 
-Six live builds from my repos — every card links to a working demo and its source.
+Six live builds I've shipped — every card links to a working demo and its source.
 
 <table>
   <tr>
@@ -36,7 +36,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/quasar-light.svg" alt="Quasar — post-quantum smart treasury, passkey vault and HTTP 402 agent spend firewall on Stellar" width="100%">
         </picture>
       </a>
-      <p><a href="https://quasar-stellar.pages.dev"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/quasar">Source ↗</a></p>
+      <p><a href="https://quasar-stellar.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/quasar">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://kestrel-tools.pages.dev">
@@ -46,7 +46,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/kestrel-light.svg" alt="Kestrel — fully on-chain central limit order book and programmable Go hook-realm DEX on Gno.land" width="100%">
         </picture>
       </a>
-      <p><a href="https://kestrel-tools.pages.dev"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/kestrel">Source ↗</a></p>
+      <p><a href="https://kestrel-tools.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/kestrel">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -58,7 +58,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/graveyard-light.svg" alt="Graveyard — survivorship-bias-free Solana DEX backtester and concentrated liquidity simulator" width="100%">
         </picture>
       </a>
-      <p><a href="https://graveyard-sol.pages.dev"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/graveyard">Source ↗</a></p>
+      <p><a href="https://graveyard-sol.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/graveyard">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://narrax.fun">
@@ -68,7 +68,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/narrax-light.svg" alt="Narrax — evidence-first Solana narrative and smart-money research workspace" width="100%">
         </picture>
       </a>
-      <p><a href="https://narrax.fun"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/wyntrax/narrax">Source ↗</a></p>
+      <p><a href="https://narrax.fun"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/wyntrax/narrax">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -80,7 +80,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/pocketvault-light.svg" alt="PocketVault — save in Gold, S&P 500, Treasuries and top stocks on Solana with fair-price checks and token safety" width="100%">
         </picture>
       </a>
-      <p><a href="https://pocketvault-sol.pages.dev"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/pocketvault">Source ↗</a></p>
+      <p><a href="https://pocketvault-sol.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/pocketvault">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://parallax-perps.pages.dev">
@@ -90,7 +90,7 @@ Six live builds from my repos — every card links to a working demo and its sou
           <img src="assets/projects/parallax-light.svg" alt="Parallax — event-hedged perps and dynamic pm-AMM terminal on Solana" width="100%">
         </picture>
       </a>
-      <p><a href="https://parallax-perps.pages.dev"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/parallax-perps">Source ↗</a></p>
+      <p><a href="https://parallax-perps.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/parallax-perps">Source</a></p>
     </td>
   </tr>
 </table>
