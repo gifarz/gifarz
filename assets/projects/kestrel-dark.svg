@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" width="640" height="296" role="img" aria-labelledby="cardTitle cardDesc">
+  <title id="cardTitle">Kestrel — GNO.LAND · DEFI</title>
+  <desc id="cardDesc">Fully on-chain O(log N) central limit order book &amp; programmable Go hook-realm DEX on Gno.land.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#101A2F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.3" cy="1.3" r="1.1" fill="#94A3B8" opacity="0.18"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="640" height="296" rx="24"/>
+    </clipPath>
+    <clipPath id="iconClip">
+      <rect x="554" y="30" width="54" height="54" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="640" height="296" fill="url(#bg)"/>
+    <rect width="640" height="296" fill="url(#dots)" opacity="0.55"/>
+    <circle cx="596" cy="18" r="200" fill="url(#glow)"/>
+    <rect x="486" y="252" width="6" height="6" fill="#FBBF24" opacity="0.5"/>
+    <rect x="476" y="262" width="4" height="4" fill="#FBBF24" opacity="0.25"/>
+  </g>
+  <rect x="0.75" y="0.75" width="638.5" height="294.5" rx="23.25" fill="none" stroke="#FBBF24" stroke-opacity="0.34" stroke-width="1.5"/>
+
+  <image x="554" y="30" width="54" height="54" href="data:image/jpeg;base64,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" clip-path="url(#iconClip)" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="553.5" y="29.5" width="55" height="55" rx="15.5" fill="none" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <text x="36" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.1" fill="#FBBF24">02 / GNO.LAND · DEFI</text>
+  <text x="36" y="121" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Kestrel</text>
+  <text x="36" y="163" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#C7D2E4">Fully on-chain O(log N) central limit order book</text>
+  <text x="36" y="191" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#C7D2E4">&amp; programmable Go hook-realm DEX on Gno.land.</text>
+    <rect x="36" y="238" width="89.2" height="30" rx="9" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.30"/>
+    <text x="80.6" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FBBF24">Gno.land</text>
+    <rect x="133.2" y="238" width="41.8" height="30" rx="9" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.30"/>
+    <text x="154.1" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FBBF24">Go</text>
+    <rect x="183.0" y="238" width="65.5" height="30" rx="9" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.30"/>
+    <text x="215.8" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FBBF24">React</text>
+  <g fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M589 262l15-15"/>
+    <path d="M593 247h11v11"/>
+  </g>
+</svg>

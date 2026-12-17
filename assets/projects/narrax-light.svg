@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" width="640" height="296" role="img" aria-labelledby="cardTitle cardDesc">
+  <title id="cardTitle">Narrax — SOLANA · INTELLIGENCE</title>
+  <desc id="cardDesc">Evidence-first narrative &amp; smart-money research workspace for tracking emerging tokens and wallets.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4338CA" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#4338CA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.3" cy="1.3" r="1.1" fill="#64748B" opacity="0.30"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="640" height="296" rx="24"/>
+    </clipPath>
+    <clipPath id="iconClip">
+      <rect x="554" y="30" width="54" height="54" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="640" height="296" fill="url(#bg)"/>
+    <rect width="640" height="296" fill="url(#dots)" opacity="0.55"/>
+    <circle cx="596" cy="18" r="200" fill="url(#glow)"/>
+    <rect x="486" y="252" width="6" height="6" fill="#4338CA" opacity="0.5"/>
+    <rect x="476" y="262" width="4" height="4" fill="#4338CA" opacity="0.25"/>
+  </g>
+  <rect x="0.75" y="0.75" width="638.5" height="294.5" rx="23.25" fill="none" stroke="#4338CA" stroke-opacity="0.24" stroke-width="1.5"/>
+
+  <rect x="554" y="30" width="54" height="54" rx="15" fill="#F8FAFC"/>
+  <image x="562" y="38" width="38" height="38" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDEgMjQxIiB3aWR0aD0iMjQxIiBoZWlnaHQ9IjI0MSI+CiAgPHBhdGggZD0iTTAuMDggMC4wOEM4MC4zNiAwLjA4IDE2MC42NCAwLjA4IDI0MC45MiAwLjA4QzI0MC45MiA4MC4zNiAyNDAuOTIgMTYwLjY0IDI0MC45MiAyNDAuOTJDMTYwLjY0IDI0MC45MiA4MC4zNiAyNDAuOTIgMC4wOCAyNDAuOTJDMC4wOCAxNjAuNjQgMC4wOCA4MC4zNiAwLjA4IDAuMDhaTTQ3LjkyIDMyLjE1QzM4LjkxIDMzLjQxIDMzLjY0IDQ0LjA3IDM3LjI3IDUyLjJDNDAgNTguMyA1MS4yNCA2Ni43NCA1Ni4zMiA3MS44NEM5MS41OSAxMDcuMjMgMTI4LjY1IDE0MC44MSAxNjMuNjcgMTc2LjVDMTcwLjYgMTgzLjU3IDE3Ny42MiAxOTAuNTggMTg0LjggMTk3LjM2QzE4OC4wNCAyMDAuNDEgMTkwLjkgMjA0LjQ2IDE5NC43OSAyMDYuN0MyMDAuMzIgMjA5Ljg3IDIwNy4yIDIwOC45OCAyMTEuODggMjA0LjcyQzIxNi45MiAyMDAuMTUgMjE3LjQ2IDE5MS44NyAyMTMuODkgMTg2LjI3QzIxMi4yMyAxODMuNjYgMjA5LjM2IDE4MS43OSAyMDcuMTkgMTc5LjY1QzIwMC4zNiAxNzIuOTIgMTkzLjUzIDE2Ni4yMiAxODYuNzQgMTU5LjQyQzE1My43IDEyNi4zNCAxMTkuODYgOTQuMzYgODYuNSA2MS42N0M3OS4yNCA1NC41NiA3MS45MiA0Ny42MiA2NC41NiA0MC42MUM1OS42IDM1Ljg3IDU1LjU0IDMxLjA4IDQ3LjkyIDMyLjE1Wk0xNTguNSAxMTYuNDRDMTYyLjk0IDExNC4xNiAxNzMuOTQgMTAxLjMyIDE3OC4yIDk3LjAzQzE5MS45MSA4My4xOSAyMDYuNzQgNzAuMDYgMjE5Ljc3IDU1LjYxQzIyNC4yNiA1MC42MyAyMjQuMTcgNDIuMTQgMjE5LjY1IDM3LjE5QzIxNS4xMyAzMi4yMiAyMDYuNTcgMzEuNDQgMjAxLjEgMzUuMjdDMTk1LjQyIDM5LjI1IDE5MC41OSA0NS42MiAxODUuNyA1MC41M0MxNzcuMDUgNTkuMjIgMTY4LjM1IDY3Ljg1IDE1OS43MyA3Ni41NkMxNTQuNjYgODEuNjkgMTQyLjQ5IDkxLjg5IDEzOS4zOSA5Ny41QzE0NS43NiAxMDMuODEgMTUyLjEzIDExMC4xMyAxNTguNSAxMTYuNDRaTTQwLjkzIDc1LjQ2QzMxLjE5IDc4LjEzIDM0LjM3IDk4LjI0IDM0LjM2IDEwNi4xN0MzNC4zNCAxMzEuMDYgMzQuMDYgMTU1Ljk0IDM0LjAyIDE4MC44M0MzNC4wMSAxOTIuMzQgMzQuMjYgMjA0Ljg2IDQ5Ljc5IDIwMy44NkM2Mi4zMSAyMDMuMDUgNjIuMzUgMTg5LjM4IDYyLjI1IDE4MC4xN0M2Mi4wNiAxNjAuNSA2Mi4zIDE0MC44MyA2Mi4zOCAxMjEuMTdDNjIuNDEgMTEzLjQyIDYzLjc5IDEwMS45MSA2Mi41MiA5NC41OUM2Mi4xNyA5Mi41OCA1OS42OSA5MC44NyA1OC4yOSA4OS41NEM1NC40NyA4NS45MSA1MC43NyA4Mi4xNyA0Ni44OSA3OC42QzQ1LjE0IDc2Ljk5IDQzLjYxIDc0LjcyIDQwLjkzIDc1LjQ2Wk0xMDcuNSAxMzIuODlDOTkuOTggMTM4LjM1IDkwLjc5IDE1MC45IDgzLjc5IDE1Ny45NkM3OS42NCAxNjIuMTQgNzEuNTIgMTY4LjggNjkuMTcgMTczLjk5QzY2LjQ4IDE3OS45NCA2Ni4yIDE5MC4xNSA3MS4xNyAxOTVDNzQuODQgMTk4LjU5IDgxLjIxIDE5OC44NiA4NS4yNiAxOTUuNzZDODkuMjkgMTkyLjY3IDkyLjc3IDE4Ny43NyA5Ni4xNyAxODRDMTAxLjM3IDE3OC4yMyAxMDYuODUgMTcyLjY0IDExMi4yIDE2Ny4wM0MxMTYuNyAxNjIuMzIgMTIzLjY0IDE1Ny4zIDEyNi42MyAxNTEuNUMxMjAuMjUgMTQ1LjMgMTEzLjg4IDEzOS4wOSAxMDcuNSAxMzIuODlaIiBkaXNwbGF5PSJub25lIiBmaWxsPSIjRkNGQ0ZDIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0cm9rZT0iI0ZDRkNGQyIgc3Ryb2tlLXdpZHRoPSIwLjI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTQ3LjkyIDMyLjE1QzU1LjU0IDMxLjA4IDU5LjYgMzUuODcgNjQuNTYgNDAuNjFDNzEuOTIgNDcuNjIgNzkuMjQgNTQuNTYgODYuNSA2MS42N0MxMTkuODYgOTQuMzYgMTUzLjcgMTI2LjM0IDE4Ni43NCAxNTkuNDJDMTkzLjUzIDE2Ni4yMiAyMDAuMzYgMTcyLjkyIDIwNy4xOSAxNzkuNjVDMjA5LjM2IDE4MS43OSAyMTIuMjMgMTgzLjY2IDIxMy44OSAxODYuMjdDMjE3LjQ2IDE5MS44NyAyMTYuOTIgMjAwLjE1IDIxMS44OCAyMDQuNzJDMjA3LjIgMjA4Ljk4IDIwMC4zMiAyMDkuODcgMTk0Ljc5IDIwNi43QzE5MC45IDIwNC40NiAxODguMDQgMjAwLjQxIDE4NC44IDE5Ny4zNkMxNzcuNjIgMTkwLjU4IDE3MC42IDE4My41NyAxNjMuNjcgMTc2LjVDMTI4LjY1IDE0MC44MSA5MS41OSAxMDcuMjMgNTYuMzIgNzEuODRDNTEuMjQgNjYuNzQgNDAgNTguMyAzNy4yNyA1Mi4yQzMzLjY0IDQ0LjA3IDM4LjkxIDMzLjQxIDQ3LjkyIDMyLjE1Wk0xNTguNSAxMTYuNDRDMTUyLjEzIDExMC4xMyAxNDUuNzYgMTAzLjgxIDEzOS4zOSA5Ny41QzE0Mi40OSA5MS44OSAxNTQuNjYgODEuNjkgMTU5LjczIDc2LjU2QzE2OC4zNSA2Ny44NSAxNzcuMDUgNTkuMjIgMTg1LjcgNTAuNTNDMTkwLjU5IDQ1LjYyIDE5NS40MiAzOS4yNSAyMDEuMSAzNS4yN0MyMDYuNTcgMzEuNDQgMjE1LjEzIDMyLjIyIDIxOS42NSAzNy4xOUMyMjQuMTcgNDIuMTQgMjI0LjI2IDUwLjYzIDIxOS43NyA1NS42MUMyMDYuNzQgNzAuMDYgMTkxLjkxIDgzLjE5IDE3OC4yIDk3LjAzQzE3My45NCAxMDEuMzIgMTYyLjk0IDExNC4xNiAxNTguNSAxMTYuNDRaTTQwLjkzIDc1LjQ2QzQzLjYxIDc0LjcyIDQ1LjE0IDc2Ljk5IDQ2Ljg5IDc4LjZDNTAuNzcgODIuMTcgNTQuNDcgODUuOTEgNTguMjkgODkuNTRDNTkuNjkgOTAuODcgNjIuMTcgOTIuNTggNjIuNTIgOTQuNTlDNjMuNzkgMTAxLjkxIDYyLjQxIDExMy40MiA2Mi4zOCAxMjEuMTdDNjIuMyAxNDAuODMgNjIuMDYgMTYwLjUgNjIuMjUgMTgwLjE3QzYyLjM1IDE4OS4zOCA2Mi4zMSAyMDMuMDUgNDkuNzkgMjAzLjg2QzM0LjI2IDIwNC44NiAzNC4wMSAxOTIuMzQgMzQuMDIgMTgwLjgzQzM0LjA2IDE1NS45NCAzNC4zNCAxMzEuMDYgMzQuMzYgMTA2LjE3QzM0LjM3IDk4LjI0IDMxLjE5IDc4LjEzIDQwLjkzIDc1LjQ2Wk0xMDcuNSAxMzIuODlDMTEzLjg4IDEzOS4wOSAxMjAuMjUgMTQ1LjMgMTI2LjYzIDE1MS41QzEyMy42NCAxNTcuMyAxMTYuNyAxNjIuMzIgMTEyLjIgMTY3LjAzQzEwNi44NSAxNzIuNjQgMTAxLjM3IDE3OC4yMyA5Ni4xNyAxODRDOTIuNzcgMTg3Ljc3IDg5LjI5IDE5Mi42NyA4NS4yNiAxOTUuNzZDODEuMjEgMTk4Ljg2IDc0Ljg0IDE5OC41OSA3MS4xNyAxOTVDNjYuMiAxOTAuMTUgNjYuNDggMTc5Ljk0IDY5LjE3IDE3My45OUM3MS41MiAxNjguOCA3OS42NCAxNjIuMTQgODMuNzkgMTU3Ljk2QzkwLjc5IDE1MC45IDk5Ljk4IDEzOC4zNSAxMDcuNSAxMzIuODlaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNy45ODAzNiAwLjIwMDkpIiBmaWxsPSIjMDUwNjA5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0cm9rZT0iIzA1MDYwOSIgc3Ryb2tlLXdpZHRoPSIwLjI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPg==" clip-path="url(#iconClip)" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="553.5" y="29.5" width="55" height="55" rx="15.5" fill="none" stroke="#4338CA" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <text x="36" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.1" fill="#4338CA">04 / SOLANA · INTELLIGENCE</text>
+  <text x="36" y="121" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.8" fill="#0F172A">Narrax</text>
+  <text x="36" y="163" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#475569">Evidence-first narrative &amp; smart-money research</text>
+  <text x="36" y="191" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#475569">workspace for tracking emerging tokens and wallets.</text>
+    <rect x="36" y="238" width="81.3" height="30" rx="9" fill="#4338CA" fill-opacity="0.075" stroke="#4338CA" stroke-opacity="0.26"/>
+    <text x="76.7" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4338CA">Next.js</text>
+    <rect x="125.3" y="238" width="81.3" height="30" rx="9" fill="#4338CA" fill-opacity="0.075" stroke="#4338CA" stroke-opacity="0.26"/>
+    <text x="165.9" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4338CA">Fastify</text>
+    <rect x="214.6" y="238" width="89.2" height="30" rx="9" fill="#4338CA" fill-opacity="0.075" stroke="#4338CA" stroke-opacity="0.26"/>
+    <text x="259.2" y="258" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4338CA">Postgres</text>
+  <g fill="none" stroke="#4338CA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M589 262l15-15"/>
+    <path d="M593 247h11v11"/>
+  </g>
+</svg>

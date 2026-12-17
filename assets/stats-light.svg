@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 166" width="1280" height="166" role="img" aria-labelledby="statsTitle">
+  <title id="statsTitle">GitHub stats for Gifar: 45 public repositories, 1,242 contributions · 1 year, 169 merged pull requests, 190 active days · 1 year</title>
+  <defs>
+    <radialGradient id="glow0" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile0"><rect x="24" y="16" width="296" height="134" rx="22"/></clipPath>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0891B2" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile1"><rect x="336" y="16" width="296" height="134" rx="22"/></clipPath>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile2"><rect x="648" y="16" width="296" height="134" rx="22"/></clipPath>
+    <radialGradient id="glow3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#059669" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile3"><rect x="960" y="16" width="296" height="134" rx="22"/></clipPath>
+  </defs>
+  <g>
+    <g clip-path="url(#tile0)">
+      <rect x="24" y="16" width="296" height="134" rx="22" fill="#FFFFFF"/>
+      <circle cx="306" cy="20" r="92" fill="url(#glow0)"/>
+    </g>
+    <rect x="24.75" y="16.75" width="294.5" height="132.5" rx="21.25" fill="none" stroke="#DDE5F0" stroke-width="1.5"/>
+    <circle cx="276" cy="56" r="18" fill="#2563EB" fill-opacity="0.10"/>
+    <g transform="translate(265.5, 45.5) scale(0.875)" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="4" width="17" height="16" rx="3.5"/><path d="M3.5 9h17"/><path d="M8 13h8M8 16.5h5"/>
+    </g>
+    <text x="52" y="88" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="#0F172A">45</text>
+    <text x="52" y="122" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#475569">Public repositories</text>
+  </g>
+  <g>
+    <g clip-path="url(#tile1)">
+      <rect x="336" y="16" width="296" height="134" rx="22" fill="#FFFFFF"/>
+      <circle cx="618" cy="20" r="92" fill="url(#glow1)"/>
+    </g>
+    <rect x="336.75" y="16.75" width="294.5" height="132.5" rx="21.25" fill="none" stroke="#DDE5F0" stroke-width="1.5"/>
+    <circle cx="588" cy="56" r="18" fill="#0891B2" fill-opacity="0.10"/>
+    <g transform="translate(577.5, 45.5) scale(0.875)" fill="none" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12h4l2.6-6.5 4.3 13 2.6-6.5H21"/>
+    </g>
+    <text x="364" y="88" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="#0F172A">1,242</text>
+    <text x="364" y="122" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#475569">Contributions · 1 year</text>
+  </g>
+  <g>
+    <g clip-path="url(#tile2)">
+      <rect x="648" y="16" width="296" height="134" rx="22" fill="#FFFFFF"/>
+      <circle cx="930" cy="20" r="92" fill="url(#glow2)"/>
+    </g>
+    <rect x="648.75" y="16.75" width="294.5" height="132.5" rx="21.25" fill="none" stroke="#DDE5F0" stroke-width="1.5"/>
+    <circle cx="900" cy="56" r="18" fill="#7C3AED" fill-opacity="0.10"/>
+    <g transform="translate(889.5, 45.5) scale(0.875)" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M6 8.4v11.1"/><path d="M18 15.6V9a3 3 0 0 0-3-3h-4.5"/><path d="M12.5 3.2 10 6l2.5 2.8"/>
+    </g>
+    <text x="676" y="88" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="#0F172A">169</text>
+    <text x="676" y="122" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#475569">Merged pull requests</text>
+  </g>
+  <g>
+    <g clip-path="url(#tile3)">
+      <rect x="960" y="16" width="296" height="134" rx="22" fill="#FFFFFF"/>
+      <circle cx="1242" cy="20" r="92" fill="url(#glow3)"/>
+    </g>
+    <rect x="960.75" y="16.75" width="294.5" height="132.5" rx="21.25" fill="none" stroke="#DDE5F0" stroke-width="1.5"/>
+    <circle cx="1212" cy="56" r="18" fill="#059669" fill-opacity="0.10"/>
+    <g transform="translate(1201.5, 45.5) scale(0.875)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="5.5" width="17" height="15" rx="3.5"/><path d="M3.5 10.5h17M8.5 3.5v4M15.5 3.5v4"/>
+    </g>
+    <text x="988" y="88" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="#0F172A">190</text>
+    <text x="988" y="122" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#475569">Active days · 1 year</text>
+  </g>
+</svg>
