@@ -87,7 +87,7 @@ Six live builds I've shipped — every card links to a working demo and its sour
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/projects/parallax-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="assets/projects/parallax-light.svg">
-          <img src="assets/projects/parallax-light.svg" alt="Parallax — event-hedged perps and dynamic pm-AMM terminal on Solana" width="100%">
+          <img src="assets/projects/parallax-light.svg" alt="Parallax — event-hedged perps and dynamic pm-AMM terminal on Solana, built for the Perps and Prediction Markets Hackathon" width="100%">
         </picture>
       </a>
       <p><a href="https://parallax-perps.pages.dev"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/gifarz/parallax-perps">Source</a></p>

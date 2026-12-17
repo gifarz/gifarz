@@ -298,7 +298,7 @@ PROJECTS = [
     {
         "slug": "parallax",
         "index": "06",
-        "eyebrow": "SOLANA · PERPS",
+        "eyebrow": "SOLANA · HACKATHON BUILD",
         "title": "Parallax",
         "desc": (
             "Event-hedged perps & dynamic pm-AMM terminal",

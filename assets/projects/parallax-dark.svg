@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" width="640" height="296" role="img" aria-labelledby="cardTitle cardDesc">
-  <title id="cardTitle">Parallax — SOLANA · PERPS</title>
+  <title id="cardTitle">Parallax — SOLANA · HACKATHON BUILD</title>
   <desc id="cardDesc">Event-hedged perps &amp; dynamic pm-AMM terminal on Solana — both legs in one atomic transaction.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -33,7 +33,7 @@
   <image x="554" y="30" width="54" height="54" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwMDAwMDAiLz4KICA8cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9IjYxIiBoZWlnaHQ9IjYxIiByeD0iMTIuNSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTQpIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwhLS0gT2Zmc2V0IHJlYXIgcGxhbmUgKEJpbmFyeSBQcm9iYWJpbGl0eSAvIEljZS1DeWFuKSAtLT4KICA8cGF0aAogICAgZD0iTTI0IDE0SDQ2TDUyIDIwVjM2TDQ2IDQySDI0VjE0WiIKICAgIHN0cm9rZT0iI0FGRERGRiIKICAgIHN0cm9rZS13aWR0aD0iMi41IgogICAgZmlsbD0icmdiYSgxNzUsMjIxLDI1NSwwLjEwKSIKICAvPgogIDwhLS0gRnJvbnQgcGxhbmUgKENvbnRpbnVvdXMgUGVycHMgLyBDcmlzcCBXaGl0ZSBQLW1vbm9ncmFtKSAtLT4KICA8cGF0aAogICAgZD0iTTE1IDUwVjIwTDIwIDE1SDM3TDQyIDIwVjMzTDM3IDM4SDIyVjUwSDE1WiIKICAgIGZpbGw9IiNGRkZGRkYiCiAgLz4KICA8IS0tIElubmVyIGFwZXJ0dXJlIGN1dCAtLT4KICA8cGF0aAogICAgZD0iTTIyIDIySDM0TDM1LjUgMjMuNVYyOS41TDM0IDMxSDIyVjIyWiIKICAgIGZpbGw9IiMwMDAwMDAiCiAgLz4KICA8IS0tIFByZWNpc2lvbiByZXRpY2xlIG5vZGUgLS0+CiAgPHJlY3QgeD0iNDQiIHk9IjQ0IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIgZmlsbD0iI0FGRERGRiIvPgo8L3N2Zz4K" clip-path="url(#iconClip)" preserveAspectRatio="xMidYMid meet"/>
   <rect x="553.5" y="29.5" width="55" height="55" rx="15.5" fill="none" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.2"/>
 
-  <text x="36" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.1" fill="#C084FC">06 / SOLANA · PERPS</text>
+  <text x="36" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.1" fill="#C084FC">06 / SOLANA · HACKATHON BUILD</text>
   <text x="36" y="121" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Parallax</text>
   <text x="36" y="163" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#C7D2E4">Event-hedged perps &amp; dynamic pm-AMM terminal</text>
   <text x="36" y="191" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#C7D2E4">on Solana — both legs in one atomic transaction.</text>
